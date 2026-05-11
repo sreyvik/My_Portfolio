@@ -5,6 +5,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import sreyvikImage from './sreyvik.png';
 import { 
   Github, 
   Linkedin, 
@@ -269,9 +270,9 @@ export default function App() {
               <div className="absolute -bottom-4 -right-4 w-full h-full border-4 border-green-600 rounded-3xl z-0 transform transition-transform group-hover:-translate-x-2 group-hover:-translate-y-2" />
               <div className="relative z-10 w-80 h-96 overflow-hidden rounded-2xl bg-gray-200">
                 <img 
-                  src="src/sreyvik.png" 
+                  src={sreyvikImage}
                   alt="Sreyvik Von"
-                  className="w-full h-full object-cover  transition-all duration-700 hover:scale-105"
+                  className="w-full h-full object-cover transition-all duration-700 hover:scale-105"
                   referrerPolicy="no-referrer"
                 />
               </div>
